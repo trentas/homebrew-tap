@@ -6,25 +6,25 @@ cask "ptop" do
     end
   end
 
-  version "1.16.0"
+  version "1.17.0"
 
   on_macos do
     on_arm do
-      sha256 "379f813486a6d40518f78cb7adfc16127f27896dff847944d9f8b236ee7c93b6"
+      sha256 "cc039280bd443cda7259d5fb3cca5c40be2555695b0d3804cf6a2c1059aca75c"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d021587d163a619a4faa5442cfccdbb851b29918b6c798317252fcd6b191df50"
+      sha256 "56627c86673af99d2b832b7a2d0b39a74c73bd300c4eae6dcb92b8044f95c6fc"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "bf60346765ce49be93f71654bb017c8109a753e9ca44fb482883b77a4e139c93"
+      sha256 "ff35ec8bc5f4b422c5fd145223d8e54405e8db84baf37db3467f6a9cf56556fb"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "b98a1ae738f5db7afd3b067dd54ea0fc35fa51c7fe97c501c75b9607fce2be48"
+      sha256 "04dd3a94ca436ccf4a1aa986a20be9393dece3117dca29d5ff0ff3fe4421148b"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-linux-amd64.tar.gz"
     end
   end
