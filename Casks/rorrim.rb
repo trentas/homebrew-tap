@@ -6,25 +6,25 @@ cask "rorrim" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "3c987519eb2ccde67c70242a5591c75a92f7e088b18a02ac73e117dd01afb701"
+      sha256 "5fde2875badf74bb08c8521dcd594496f45ad0cb535fc087610c9977c3168233"
       url "https://github.com/trentas/rorrim/releases/download/v#{version}/rorrim-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "aa12bc2183b28f0af67f56fb45df3128fd6e1771435b5b21cfdcdf15e486173d"
+      sha256 "f0738628f87666a7c72dbdddf0c2bf19e4e8125fbac822e97c51ac67b1ea62e3"
       url "https://github.com/trentas/rorrim/releases/download/v#{version}/rorrim-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1004aa8c431fb089ad8b218f2ee66c2a8d1c89f5f8c22b8ad8faab13c1fc7c19"
+      sha256 "2206e70aaddd90205e0aaa408ce935947379bb94b2f287e361a6eda13cb34964"
       url "https://github.com/trentas/rorrim/releases/download/v#{version}/rorrim-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "e9e57c96e537d33a1056b02bb62cd67925b49b39f257e7e1665e37bb61305e85"
+      sha256 "aac3b6fe3b70acff046138e788b8069b91ab889c658781c94cc669f68c1cbfcb"
       url "https://github.com/trentas/rorrim/releases/download/v#{version}/rorrim-#{version}-linux-amd64.tar.gz"
     end
   end
