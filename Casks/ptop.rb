@@ -6,25 +6,25 @@ cask "ptop" do
     end
   end
 
-  version "1.18.0"
+  version "1.19.0"
 
   on_macos do
     on_arm do
-      sha256 "cdc67150a2273d88cc78785cb77f02f766eecab2a00a456b4a85bba027fecd22"
+      sha256 "97dcb66033eb9e8da694ea8a2ead774269a9ca7c600c93fed8655fc0d37a5ec6"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "2e863cb8f1d5d6fa76e25e14246b460d7adb5f528a59b518939a639c3cba757c"
+      sha256 "1a785df0afc0e456af698ec00872885115f7e8a5ac24b5e6fc6629648513a8d6"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f934c5dba8a4a2b075de5ef6f663900c9c381201f98b707611eafb5b6aec6c51"
+      sha256 "b95167c7a69e233886137fbf3b5006d08b81cac6f60f1b07d663f2b1bb4eb2ac"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "3d622e727ce68a590f5d03e9f55c3d767ce02f44a5775b5e7c97867996f43fbd"
+      sha256 "639ee8380208babdead739bb127a361ead38dd03224c8981a7a8be662136a124"
       url "https://github.com/trentas/ptop/releases/download/v#{version}/ptop-#{version}-linux-amd64.tar.gz"
     end
   end
@@ -41,7 +41,7 @@ cask "ptop" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Run as root: sudo ptop -pid <PID>
 
     On Linux, all panels are backed by eBPF. On macOS, collectors fall back
